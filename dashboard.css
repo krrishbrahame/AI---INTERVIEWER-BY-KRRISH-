@@ -1,0 +1,161 @@
+:root {
+  --dashboard-blue: #2563eb;
+  --dashboard-navy: #0f172a;
+  --dashboard-slate: #64748b;
+  --dashboard-border: #e2e8f0;
+  --dashboard-soft: #eff6ff;
+  --dashboard-bg: #f8fbff;
+}
+
+[data-testid="stHeader"],
+[data-testid="stToolbar"],
+[data-testid="stSidebar"],
+[data-testid="stSidebarCollapsedControl"] {
+  display: none;
+}
+
+[data-testid="stMainBlockContainer"] {
+  max-width: 1040px;
+  padding: 0 1.5rem 3.5rem;
+  background: var(--dashboard-bg);
+}
+
+.st-key-dashboard-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  margin: 0 -1.5rem 2.25rem;
+  padding: 0.85rem 1.5rem;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.95);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+}
+
+.st-key-dashboard-topbar [data-testid="stImage"] img {
+  width: 48px;
+  height: 48px;
+  border: 2px solid #dbeafe;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.st-key-dashboard-topbar [data-testid="stMarkdownContainer"] p {
+  margin: 0;
+}
+
+.st-key-dashboard-topbar [data-testid="stCaptionContainer"] {
+  margin-top: 0.1rem;
+  color: var(--dashboard-slate);
+  font-size: 0.72rem;
+}
+
+.st-key-dashboard-topbar [data-testid="stButton"] button {
+  min-height: 42px;
+  border: 1px solid #dbeafe;
+  border-radius: 9px;
+  background: var(--dashboard-soft);
+  color: #1d4ed8;
+  font-weight: 750;
+}
+
+[data-testid="stTitle"] {
+  color: var(--dashboard-navy);
+  font-weight: 780;
+  letter-spacing: -0.035em;
+}
+
+[data-testid="stMarkdownContainer"] {
+  color: var(--dashboard-navy);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+}
+
+[data-testid="stForm"] {
+  padding: 1.4rem;
+  border: 1px solid var(--dashboard-border);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.06);
+}
+
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea {
+  border-color: #dbe4ef;
+  border-radius: 9px;
+  background: #fff;
+}
+
+[data-testid="stTextInput"] input:focus,
+[data-testid="stTextArea"] textarea:focus {
+  border-color: var(--dashboard-blue);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.11);
+}
+
+[data-testid="stFormSubmitButton"] button,
+[data-testid="stButton"] button {
+  border-radius: 9px;
+  font-weight: 750;
+}
+
+[data-testid="stFormSubmitButton"] button[kind="primary"],
+[data-testid="stButton"] button[kind="primary"] {
+  border-color: var(--dashboard-blue);
+  background: var(--dashboard-blue);
+  color: #fff;
+}
+
+[data-testid="stChatMessage"] {
+  max-width: 820px;
+  padding: 1.15rem;
+  border: 1px solid #dbeafe;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(37, 99, 235, 0.07);
+}
+
+[data-testid="stChatMessageAvatar"] img {
+  width: 52px;
+  height: 52px;
+  border: 2px solid #dbeafe;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+[data-testid="stProgress"] > div {
+  border-radius: 999px;
+  background: #dbeafe;
+}
+
+[data-testid="stProgress"] > div > div {
+  background: var(--dashboard-blue);
+}
+
+[data-testid="stExpander"] {
+  border: 1px solid var(--dashboard-border);
+  border-radius: 11px;
+  background: #fff;
+}
+
+[data-testid="stMetric"] {
+  padding: 1.1rem;
+  border: 1px solid #dbeafe;
+  border-radius: 13px;
+  background: #fff;
+}
+
+@media (max-width: 640px) {
+  [data-testid="stMainBlockContainer"] {
+    padding-right: 0.85rem;
+    padding-left: 0.85rem;
+  }
+
+  .st-key-dashboard-topbar {
+    margin-right: -0.85rem;
+    margin-left: -0.85rem;
+    padding-right: 0.85rem;
+    padding-left: 0.85rem;
+  }
+
+  [data-testid="stForm"] {
+    padding: 1.1rem;
+  }
+}
